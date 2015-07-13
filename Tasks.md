@@ -12,5 +12,3 @@
 * Implement per-contact colours and notification settings
 * Implement a message draft feature
 * Add JavaDoc comments
-* Organize string usage and make sure all strings are resources
-* Replace org.simple.json with built-in library
