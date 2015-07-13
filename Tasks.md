@@ -3,7 +3,6 @@
 * Finish implementing the synchronization interval feature
 
 ## Medium priority ##
-* Investigate Unicode problems
 * Load messages on demand
 
 ## Low priority ##
@@ -12,4 +11,5 @@
 * Add JavaDoc comments
 
 ## Won't fix ##
-* Investigate white menu text
+* White menu text on hardware overflow menu
+* Non-ASCII characters mangled when sending text messages
