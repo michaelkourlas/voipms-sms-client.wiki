@@ -3,7 +3,6 @@
 * Finish implementing the synchronization interval feature
 
 ## Medium priority ##
-* Implement a donation in-app purchase feature
 * Pull photo from identity profile for the DID image
 * Investigate white menu text
 * Investigate Unicode problems
