@@ -3,7 +3,6 @@
 * Finish implementing the synchronization interval feature
 
 ## Medium priority ##
-* Pull photo from identity profile for the DID image
 * Investigate Unicode problems
 * Load messages on demand
 
