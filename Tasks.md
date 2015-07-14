@@ -1,5 +1,4 @@
 ## High priority ##
-* Finish implementing the import and export mechanism
 * Finish implementing the synchronization interval feature
 
 ## Medium priority ##
