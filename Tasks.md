@@ -6,7 +6,7 @@
 
 ## Low priority ##
 * Implement per-contact colours and notification settings
-* Implement a message draft feature
+* Implement a message draft feature (and transfer unfinished message in quick reply window to actual window)
 * Add JavaDoc comments
 
 ## Won't fix ##
