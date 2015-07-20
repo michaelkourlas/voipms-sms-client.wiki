@@ -4,6 +4,7 @@
 ## Medium priority ##
 * Load messages on demand
 * Implement a message draft feature (and transfer unfinished message in quick reply window to actual window)
+* Add option to delete messages when downloaded
 
 ## Low priority ##
 * Implement per-contact colours and notification settings
