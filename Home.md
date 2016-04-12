@@ -1,1 +1,1 @@
-Welcome to the voipms-sms-client wiki! For a list of tasks, click [here](https://github.com/michaelkourlas/voipms-sms-client/wiki/Tasks).
+Welcome to the VoIP.ms SMS wiki! For help, click [here](https://github.com/michaelkourlas/voipms-sms-client/wiki/VoIP.ms-SMS-Help).
