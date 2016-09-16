@@ -71,7 +71,7 @@ Normally, synchronization does not retrieve messages that have been deleted loca
 
 ### Propagate local deletions
 
-Normally, synchronization< does not delete messages stored on the VoIP.ms servers that were deleted locally. You can choose to do this by enabling this option.
+Normally, synchronization does not delete messages stored on the VoIP.ms servers that were deleted locally. You can choose to do this by enabling this option.
 
 ### Propagate remote deletions
 
