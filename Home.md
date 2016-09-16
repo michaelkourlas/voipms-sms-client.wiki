@@ -51,7 +51,7 @@ This limited update only looks at messages dated after the most recent message s
 
 ### Synchronization interval
 
-You can configure the application to perform synchronizations automatically. Since it's not necessary to synchronize that often, the smallest interval is one day.
+You can configure the application to perform synchronizations automatically. Smaller intervals consume more battery life.
 
 ### Message retrieval start date
 
@@ -81,7 +81,9 @@ Normally, synchronization does not delete messages stored locally if they have b
 
 ## Notifications
 
-This application supports push notifications using Google Cloud Messaging. To enable push notifications:
+### Push notifications
+
+This application also supports push notifications using Google Cloud Messaging. To enable push notifications:
 
 *   make sure your device is connected to the Internet, then enable notifications in Settings; and
 *   access the SMS settings for your DID on the VoIP.ms portal and enable the 'SMS URL Callback' feature, entering the following URL into the neighbouring field: [http://voipmssms-kourlas.rhcloud.com/sms_callback?did={TO}](http://voipmssms-kourlas.rhcloud.com/sms_callback?did={TO})
@@ -93,6 +95,10 @@ The application will attempt to configure the URL callback feature for you autom
 When push notifications are enabled, the application stores your DID and GCM registration ID on a server run by the developer. When your DID receives a text message, VoIP.ms will send a callback to the server. The server will then forward the callback to your device using Google Cloud Messaging.
 
 To protect your privacy, the server **only** links DIDs with GCM registration IDs and tells your device when to sync with the VoIP.ms servers. It does not process or store the text of individual SMSes.
+
+### Regular notifications
+
+If you'd rather not enable push notifications for whatever reason, the application can also simply display notifications whenever a new message is received during synchronization with the VoIP.ms servers. This can be a reasonable substitute for push notifications if automatic synchronization is enabled, though obviously this solution consumes more battery life.
 
 ## Database
 
