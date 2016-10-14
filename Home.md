@@ -13,6 +13,10 @@
 
 ## Account
 
+### Enabling SMS on the DID
+
+For this application to work, your DID must have the SMS function enabled. This can be done by editing your DID from the [Manage DID menu](https://voip.ms/m/managedid.php). On your DID page, make sure the "Enable SMS" box is checked at the bottom of the page.
+
 ### Email address and API password
 
 This application requires access to the VoIP.ms API in order to retrieve SMS messages from your VoIP.ms account.
