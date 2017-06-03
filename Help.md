@@ -60,17 +60,17 @@ In general, it is only necessary to synchronize when you want to download messag
 
 ### Synchronization interval
 
-You can configure the application to schedule automatic synchronizations. Smaller intervals consume more battery life.
+You can configure the app to schedule automatic synchronizations. Smaller intervals consume more battery life.
 
 It is not necessary to schedule automatic synchronizations simply to retrieve new messages. All new messages are downloaded automatically when the main conversations screen is loaded and when a push notification is received.
 
 In general, it is only necessary to schedule automatic synchronizations when you cannot use push notification, such as when you are using the F-Droid version of the app.
 
-### Message retrieval start date
+### Synchronization start date
 
-When the application synchronizes with the VoIP.ms servers, it only retrieves messages on or after the message retrieval start date.
+When the app synchronizes with the VoIP.ms servers, it only retrieves messages on or after the synchronization start date.
 
-By default, this date is set to the date you installed the application. It is recommended that you set this to the date on which you created your VoIP.ms account and then perform a synchronization, so that all of your messages will be downloaded.
+By default, this date is set to the date you installed the app. It is recommended that you set this to the date on which you created your VoIP.ms account and then perform a synchronization, so that all of your messages will be downloaded.
 
 ## Notifications
 
