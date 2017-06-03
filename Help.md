@@ -105,7 +105,9 @@ This option exports the database to a specified file. This allows you to make ba
 
 ### Clean up database
 
-This option allows you to remove certain data from the database that might be considered outdated or no longer useful, such as messages and metadata associated with a DID you no longer use. This information is stored in case you start using this DID again, but it can be safely deleted if you will never do so or .
+This option allows you to remove certain data from the database that might be considered outdated or no longer useful, such as:
+* metadata associated with deleted messages, which is stored to prevent the app from downloading deleted messages again; and
+* messages and metadata associated with a DID you no longer use, which is stored in case you start using this DID again.
 
 ### Delete database
 
