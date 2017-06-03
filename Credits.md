@@ -199,12 +199,11 @@ third-party archives.
     See the License for the specific language governing permissions and
     limitations under the License.
 
-
 # Notices #
 
-## Creative Commons Attribution 4.0 International ##
+## Apache License 2.0 ##
 
-The following components are provided under the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) 
-license:
+The following components are provided under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0):
 
-* [Material Design Icons](https://github.com/google/material-design-icons) from [Google](http://www.google.com).
+* [recycler-fast-scroll](https://github.com/FutureMind/recycler-fast-scroll) from [FutureMind](https://github.com/FutureMind).
+* [material-design-icons](https://github.com/google/material-design-icons) from [Google](https://github.com/google).
