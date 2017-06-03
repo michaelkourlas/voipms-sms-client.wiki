@@ -1,14 +1,14 @@
 # Contents
 
-*   [Quick Start](#quickstart)
-*   [Settings](#settings)
-    *   [Account](#account)
-    *   [Synchronization](#synchronization)
-    *   [Notifications](#notifications)
-    *   [Database](#database)
-*   [Donations](#donations)
-*   [Contacting the Developer](#contacting_the_developer)
-*   [Reporting Bugs](#reporting_bugs)
+* [Quick Start](#quickstart)
+* [Settings](#settings)
+  * [Account](#account)
+  * [Synchronization](#synchronization)
+  * [Notifications](#notifications)
+  * [Database](#database)
+* [Donations](#donations)
+* [Contacting the Developer](#contacting_the_developer)
+* [Reporting Bugs](#reporting_bugs)
 
 # Quick Start
 
@@ -32,24 +32,22 @@ For this app to work, the DIDs you wish to use with the app must have the SMS fu
 
 ### Email address and API password
 
-This app requires access to the VoIP.ms API in order to retrieve SMS messages from your VoIP.ms account.
-
-As such, before using this app, please ensure that you have used the VoIP.ms [API Configuration menu](https://www.voip.ms/m/api.php) to:
+This app requires access to the VoIP.ms API in order to retrieve SMS messages from your VoIP.ms account. As such, before using this app, please ensure that you have used the VoIP.ms [API Configuration menu](https://www.voip.ms/m/api.php) to:
 
 *   enable API access for your VoIP.ms account;
 *   set an API password (which is **distinct** from your account password); and
 *   set a list of approved IP addresses (or "0.0.0.0" to allow access from any IP address).
 
-When signing into this app in Settings, please use:
+When signing into this app in *Settings*, please use:
 
 *   the email address you use to sign into the VoIP.ms portal (**not** your SIP username); and
 *   the API password which you set above.
 
 ### DIDs (phone numbers)
 
-This application send and receive messages from multiple DID (phone number) in your account at a time.
+This app can send and receive messages from multiple DID (phone number) in your account at a time.
 
-As such, before using this application, you must select a DID from a list of SMS-enabled DIDs in your VoIP.ms account in Settings.
+Before using this app, you must select one or more DIDs from a list of SMS-enabled DIDs in your VoIP.ms account in Settings.
 
 ## Synchronization
 
