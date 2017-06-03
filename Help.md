@@ -13,7 +13,7 @@
 
 # Quick Start
 
-1. Go to the VoIP.ms [Manage DID menu](https://voip.ms/m/managedid.php) and open the configuration options for the DIDs you wish to use with the app. Ensure that the "Enable SMS" box is checked at the bottom of the page.
+1. Go to the VoIP.ms [Manage DID menu](https://voip.ms/m/managedid.php) and open the configuration options for the DIDs you wish to use with the app. Ensure that the *Enable SMS* box is checked at the bottom of the page.
 2. Go to the VoIP.ms [API Configuration menu](https://www.voip.ms/m/api.php) and:
    * enable API access for your VoIP.ms account;
    * set an API password (which is **distinct** from your account password); and
@@ -21,7 +21,7 @@
 3. Go the *Settings* page in the app and set:
    * the *Email address* field to the email you use to sign into the VoIP.ms portal (**not** your SIP username); and
    * the *Password* field to the API password which you set above.
-4. Click the *DIDs (phone numbers)* option in *Settings* and select the DIDs you wish to use with the app.
+4. Go the *Settings* page in the app and select the *DIDs (phone numbers)* option. Select the DIDs you wish to use with the app.
 
 # Settings
 
