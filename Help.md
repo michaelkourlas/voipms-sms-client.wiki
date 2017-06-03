@@ -72,6 +72,16 @@ When the app synchronizes with the VoIP.ms servers, it only retrieves messages o
 
 By default, this date is set to the date you installed the app. It is recommended that you set this to the date on which you created your VoIP.ms account and then perform a synchronization, so that all of your messages will be downloaded.
 
+### Retrieve only recent messages
+
+Normally, synchronization retrieves all messages dated on or after the synchronization start date. You can configure synchronization to retrieve only those messages from the VoIP.ms servers that are dated after the most recent message that is stored locally by enabling this option.
+
+This option significantly reduces the amount of data that synchronization uses.
+
+### Retrieve deleted messages
+
+Normally, synchronization does not retrieve messages that have been deleted locally. You can choose to restore these messages during synchronization by enabling this option.
+
 ## Notifications
 
 ### Push notifications
