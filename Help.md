@@ -3,8 +3,9 @@
 * [Quick Start](#quickstart)
 * [Settings](#settings)
   * [Account](#account)
-  * [Synchronization](#synchronization)
   * [Notifications](#notifications)
+  * [Synchronization](#synchronization)
+  * [Network](#network)
   * [Database](#database)
 * [Donations](#donations)
 * [Contacting the Developer](#contacting_the_developer)
@@ -28,7 +29,7 @@
 
 ### Enabling SMS on the DID
 
-For this app to work, the DIDs you wish to use with the app must have the SMS function enabled. This can be done by editing your DID from the [Manage DID menu](https://voip.ms/m/managedid.php). On your DID page, make sure the "Enable SMS" box is checked at the bottom of the page.
+For this app to work, the DIDs you wish to use with the app must have the SMS function enabled. This can be done by editing your DID from the VoIP.ms [Manage DID menu](https://voip.ms/m/managedid.php). On your DID page, make sure the "Enable SMS" box is checked at the bottom of the page.
 
 ### Email address and API password
 
@@ -96,44 +97,46 @@ Normally, synchronization does not delete messages stored locally if they have b
 
 ### Push notifications
 
-This application also supports push notifications using Google Cloud Messaging. To enable push notifications:
+This application supports push notifications using Firebase Cloud Messaging. Push notifications are automatically setup when selecting DIDs if notifications are enabled.
 
-*   make sure your device is connected to the Internet, then enable notifications in Settings; and
-*   access the SMS settings for your DID on the VoIP.ms portal and enable the 'SMS URL Callback' feature, entering the following URL into the neighbouring field: [http://voipmssms-kourlas.rhcloud.com/sms_callback?did={TO}](http://voipmssms-kourlas.rhcloud.com/sms_callback?did={TO})
+However, if setup fails for whatever reason, you can configure them manually by:
+* accessing the settings for your DIDs on the VoIP.ms [Manage DID menu](https://voip.ms/m/managedid.php);
+* enabling the *SMS URL Callback* feature; and
+* entering the following URL into the neighbouring field: [https://us-central1-voip-ms-sms-9ee2b.cloudfunctions.net/notify?did={TO}](https://us-central1-voip-ms-sms-9ee2b.cloudfunctions.net/notify?did={TO})
 
-You can make changes to VoIP.ms DID settings [here](https://voip.ms/m/managedid.php).
+If push notifications are configured correctly, VoIP.ms will send a callback to Google when your DID receives a text message. Google will then forward the callback to your device using Firebase Cloud Messaging.
 
-The application will attempt to configure the URL callback feature for you automatically when you enable notifications; this second step is only necessary if the automatic configuration fails.
-
-When push notifications are enabled, the application stores your DID and GCM registration ID on a server run by the developer. When your DID receives a text message, VoIP.ms will send a callback to the server. The server will then forward the callback to your device using Google Cloud Messaging.
-
-To protect your privacy, the server **only** links DIDs with GCM registration IDs and tells your device when to sync with the VoIP.ms servers. It does not process or store the text of individual SMSes.
+To protect your privacy, the callback is configured to **only** include your DID. It does not include the text of individual messages.
 
 ### Regular notifications
 
-If you'd rather not enable push notifications for whatever reason, the application can also simply display notifications whenever a new message is received during synchronization with the VoIP.ms servers. This can be a reasonable substitute for push notifications if automatic synchronization is enabled, though obviously this solution consumes more battery life.
+If push notifications could not be enabled or if you are using the F-Droid version of the app, you will still receive notifications whenever a new message is received during synchronization with the VoIP.ms servers if notifications are enabled. 
+
+This can be a reasonable substitute for push notifications if automatic synchronization is enabled, though obviously this solution consumes more battery life.
 
 ## Database
 
-### Edit message database
+### Import database
 
-This option exports the message database in JSON format and allows you to make changes to it using a text editor.
+This option imports the database from a specified file. The database must be in the standard SQLite binary database format and must have the database name and tables required by the app.
 
-This allows you to make backups of the database in case you delete messages from the VoIP.ms servers or simply want to avoid re-downloading them all from the servers after resetting your phone.
+### Export database
 
-### Delete message database
+This option exports the database to a specified file. This allows you to make backups of the database in case you delete messages from the VoIP.ms servers or simply want to avoid re-downloading them all from the servers after resetting your phone.
 
-This option deletes the entire SMS message database. This option is useful if you want to clean out old messages associated with a DID you no longer use.
+### Clean up database
+
+This option allows you to remove certain data from the database that might be considered outdated or no longer useful, such as:
+* metadata associated with deleted messages, which is stored in case you want to delete these messages from VoIP.ms; and 
+* messages and metadata associated with a DID you no longer use, which is stored in case you start using this DID again.
+
+### Delete database
+
+This option deletes the entire database.
 
 # Donations
 
-If you'd like, you can make a donation to the developer using Google's in-app purchase feature in $0.99 CAD increments (or the equivalent in your local currency) using the Donate option in the application's main menu.
-
-The in-app purchase is consumed immediately after you make the donation, so you can donate as many times as you'd like! :)
-
-If you'd rather donate via PayPal, please click [here](https://paypal.me/kourlas).
-
-**Note**: Making a donation does not unlock any additional features.
+If you'd like, you can make a donation to the developer using [PayPal](https://paypal.me/kourlas). Note that making a donation does not unlock any additional features.
 
 # Reporting Bugs
 
@@ -141,4 +144,4 @@ If you believe you've found a bug, feel free to file a report at the project's G
 
 # Contacting the Developer
 
-If you have any further questions, feel free to contact the developer at [michael@kourlas.net](mailto:michael@kourlas.net).
+If you have any further questions, feel free to contact the developer at [michael@kourlas.com](mailto:michael@kourlas.com).
