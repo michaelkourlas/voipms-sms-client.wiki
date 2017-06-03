@@ -13,14 +13,17 @@
 
 # Quick Start
 
-1. Go to the VoIP.ms [Manage DID menu](https://voip.ms/m/managedid.php) and open the configuration options for the DIDs you wish to use with the app. Ensure that the *Enable SMS* box is checked at the bottom of the page.
+1. Go to the VoIP.ms [Manage DID menu](https://voip.ms/m/managedid.php) and open the configuration options for the DIDs you wish to use with the app. Ensure that the *Enable SMS* option is enabled.
+
 2. Go to the VoIP.ms [API Configuration menu](https://www.voip.ms/m/api.php) and:
    * enable API access for your VoIP.ms account;
    * set an API password (which is **distinct** from your account password); and
    * set the list of approved IP addresses to "0.0.0.0".
+
 3. Go the *Settings* page in the app and set:
    * the *Email address* field to the email you use to sign into the VoIP.ms portal (**not** your SIP username); and
    * the *Password* field to the API password which you set above.
+
 4. Go the *Settings* page in the app and select the *DIDs (phone numbers)* option. Select the DIDs you wish to use with the app.
 
 # Settings
@@ -29,26 +32,24 @@
 
 ### Enabling SMS on the DID
 
-For this app to work, the DIDs you wish to use with the app must have the SMS function enabled. This can be done by editing your DID from the VoIP.ms [Manage DID menu](https://voip.ms/m/managedid.php). On your DID page, make sure the "Enable SMS" box is checked at the bottom of the page.
+For this app to work, the DIDs you wish to use with the app must have the SMS function enabled. This can be done by editing your DID from the VoIP.ms [Manage DID menu](https://voip.ms/m/managedid.php). On your DID page, make sure the *Enable SMS* option is enabled.
 
 ### Email address and API password
 
 This app requires access to the VoIP.ms API in order to retrieve SMS messages from your VoIP.ms account. As such, before using this app, please ensure that you have used the VoIP.ms [API Configuration menu](https://www.voip.ms/m/api.php) to:
-
-*   enable API access for your VoIP.ms account;
-*   set an API password (which is **distinct** from your account password); and
-*   set a list of approved IP addresses (or "0.0.0.0" to allow access from any IP address).
+* enable API access for your VoIP.ms account;
+* set an API password (which is **distinct** from your account password); and
+* set a list of approved IP addresses (or "0.0.0.0" to allow access from any IP address).
 
 When signing into this app in *Settings*, please use:
-
-*   the email address you use to sign into the VoIP.ms portal (**not** your SIP username); and
-*   the API password which you set above.
+* the email address you use to sign into the VoIP.ms portal (**not** your SIP username); and
+* the API password which you set above.
 
 ### DIDs (phone numbers)
 
-This app can send and receive messages from multiple DID (phone number) in your account at a time.
+This app can send and receive messages from multiple DIDs (phone numbers) in your account at a time.
 
-Before using this app, you must select one or more DIDs from a list of SMS-enabled DIDs in your VoIP.ms account in Settings.
+Before using this app, you must select one or more DIDs from a list of SMS-enabled DIDs in your VoIP.ms account in *Settings*.
 
 ## Synchronization
 
@@ -61,11 +62,13 @@ Synchronization tends to use up a lot of data if you don't have the "Retrieve on
 
 In general, it is not necessary to perform a synchronization to retrieve new messages; all new messages are downloaded automatically when the main conversations screen is loaded and when a push notification is received.
 
-This limited update only looks at messages dated after the most recent message stored locally (similar to the "Retrieve only recent messages" option), so it uses up a lot less data.
+This limited update only looks at messages dated after the most recent message stored locally (similar to the "Retrieve only recent messages" option), so it uses less data.
 
 ### Synchronization interval
 
 You can configure the application to perform synchronizations automatically. Smaller intervals consume more battery life.
+
+Note that it is not necessary to schedule automatic synchronizations simply to retrieve new messages. All new messages are downloaded automatically when the main conversations screen is loaded and when a push notification is received.
 
 ### Message retrieval start date
 
