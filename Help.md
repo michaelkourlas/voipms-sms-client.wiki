@@ -30,26 +30,24 @@
 
 ## Account
 
-### Enabling SMS on the DID
+### Enabling SMS on you DIDs
 
-For this app to work, the DIDs you wish to use with the app must have the SMS function enabled. This can be done by editing your DID from the VoIP.ms [Manage DID menu](https://voip.ms/m/managedid.php). On your DID page, make sure the *Enable SMS* option is enabled.
+The DIDs you wish to use with the app must have the SMS function enabled. Go to the VoIP.ms [Manage DID menu](https://voip.ms/m/managedid.php) and open the configuration options for the DIDs you wish to use with the app. Ensure that the *Enable SMS* option is enabled.
 
 ### Email address and API password
 
-This app requires access to the VoIP.ms API in order to retrieve SMS messages from your VoIP.ms account. As such, before using this app, please ensure that you have used the VoIP.ms [API Configuration menu](https://www.voip.ms/m/api.php) to:
+This app requires access to the VoIP.ms API in order to retrieve SMS messages from your VoIP.ms account. Go to the VoIP.ms [API Configuration menu](https://www.voip.ms/m/api.php) and:
 * enable API access for your VoIP.ms account;
 * set an API password (which is **distinct** from your account password); and
 * set a list of approved IP addresses (or "0.0.0.0" to allow access from any IP address).
 
-When signing into this app in *Settings*, please use:
-* the email address you use to sign into the VoIP.ms portal (**not** your SIP username); and
-* the API password which you set above.
+When signing into this app using the *Settings* page in the app, set:
+* the *Email address* field to the email you use to sign into the VoIP.ms portal (**not** your SIP username); and
+* the *Password* field to the API password which you set above.
 
 ### DIDs (phone numbers)
 
-This app can send and receive messages from multiple DIDs (phone numbers) in your account at a time.
-
-Before using this app, you must select one or more DIDs from a list of SMS-enabled DIDs in your VoIP.ms account in *Settings*.
+This app can send and receive messages from multiple DIDs (phone numbers) in your account at a time. Go the *Settings* page in the app and select the *DIDs (phone numbers)* option. Select the DIDs you wish to use with the app.
 
 ## Synchronization
 
