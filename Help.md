@@ -1,5 +1,6 @@
 # Contents
 
+*   [Quick Start](#quickstart)
 *   [Settings](#settings)
     *   [Account](#account)
     *   [Synchronization](#synchronization)
@@ -9,34 +10,44 @@
 *   [Contacting the Developer](#contacting_the_developer)
 *   [Reporting Bugs](#reporting_bugs)
 
+# Quick Start
+
+1. Go to the VoIP.ms [Manage DID menu](https://voip.ms/m/managedid.php) and open the configuration options for the DIDs you wish to use with the app. Ensure that the "Enable SMS" box is checked at the bottom of the page.
+2. Go to the VoIP.ms [API Configuration menu](https://www.voip.ms/m/api.php) and:
+   * enable API access for your VoIP.ms account;
+   * set an API password (which is **distinct** from your account password); and
+   * set the list of approved IP addresses to "0.0.0.0".
+3. Go the *Settings* page in the app and set:
+   * the *Email address* field to the email you use to sign into the VoIP.ms portal (**not** your SIP username); and
+   * the *Password* field to the API password which you set above.
+4. Click the *DIDs (phone numbers)* option in *Settings* and select the DIDs you wish to use with the app.
+
 # Settings
 
 ## Account
 
 ### Enabling SMS on the DID
 
-For this application to work, your DID must have the SMS function enabled. This can be done by editing your DID from the [Manage DID menu](https://voip.ms/m/managedid.php). On your DID page, make sure the "Enable SMS" box is checked at the bottom of the page.
+For this app to work, the DIDs you wish to use with the app must have the SMS function enabled. This can be done by editing your DID from the [Manage DID menu](https://voip.ms/m/managedid.php). On your DID page, make sure the "Enable SMS" box is checked at the bottom of the page.
 
 ### Email address and API password
 
-This application requires access to the VoIP.ms API in order to retrieve SMS messages from your VoIP.ms account.
+This app requires access to the VoIP.ms API in order to retrieve SMS messages from your VoIP.ms account.
 
-As such, before using this application, please ensure that you have:
+As such, before using this app, please ensure that you have used the VoIP.ms [API Configuration menu](https://www.voip.ms/m/api.php) to:
 
-*   enabled API access for your VoIP.ms account;
+*   enable API access for your VoIP.ms account;
 *   set an API password (which is **distinct** from your account password); and
 *   set a list of approved IP addresses (or "0.0.0.0" to allow access from any IP address).
 
-You can make changes to VoIP.ms API settings [here](https://www.voip.ms/m/api.php).
-
-When signing into this application in Settings, please use:
+When signing into this app in Settings, please use:
 
 *   the email address you use to sign into the VoIP.ms portal (**not** your SIP username); and
 *   the API password which you set above.
 
-### DID (phone number)
+### DIDs (phone numbers)
 
-This application can only retrieve SMS messages from one DID (phone number) in your account at a time.
+This application send and receive messages from multiple DID (phone number) in your account at a time.
 
 As such, before using this application, you must select a DID from a list of SMS-enabled DIDs in your VoIP.ms account in Settings.
 
