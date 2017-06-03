@@ -16,11 +16,13 @@
 1. Go to the VoIP.ms [Manage DID menu](https://voip.ms/m/managedid.php) and open the configuration options for the DIDs you wish to use with the app. Ensure that the *Enable SMS* option is enabled.
 
 2. Go to the VoIP.ms [API Configuration menu](https://www.voip.ms/m/api.php) and:
+
    * enable API access for your VoIP.ms account;
    * set an API password (which is **distinct** from your account password); and
    * set the list of approved IP addresses to "0.0.0.0".
 
 3. Go the *Settings* page in the app and set:
+
    * the *Email address* field to the email you use to sign into the VoIP.ms portal (**not** your SIP username); and
    * the *Password* field to the API password which you set above.
 
@@ -30,18 +32,20 @@
 
 ## Account
 
-### Enabling SMS on you DIDs
+### Enabling SMS on your DIDs
 
 The DIDs you wish to use with the app must have the SMS function enabled. Go to the VoIP.ms [Manage DID menu](https://voip.ms/m/managedid.php) and open the configuration options for the DIDs you wish to use with the app. Ensure that the *Enable SMS* option is enabled.
 
 ### Email address and API password
 
 This app requires access to the VoIP.ms API in order to retrieve SMS messages from your VoIP.ms account. Go to the VoIP.ms [API Configuration menu](https://www.voip.ms/m/api.php) and:
+
 * enable API access for your VoIP.ms account;
 * set an API password (which is **distinct** from your account password); and
 * set a list of approved IP addresses (or "0.0.0.0" to allow access from any IP address).
 
 When signing into this app using the *Settings* page in the app, set:
+
 * the *Email address* field to the email you use to sign into the VoIP.ms portal (**not** your SIP username); and
 * the *Password* field to the API password which you set above.
 
@@ -51,28 +55,23 @@ This app can send and receive messages from multiple DIDs (phone numbers) in you
 
 ## Synchronization
 
-You can initiate a synchronization with the VoIP.ms servers by swiping down on the conversations list.
+You can initiate a synchronization with the VoIP.ms servers by swiping down on the conversations list. Synchronization uses up a lot of data, so you should minimize how often you do it.
 
-Synchronization tends to use up a lot of data if you don't have the "Retrieve only recent messages" option enabled, so you should minimize how often you do it. In general, it is only necessary to synchronize:
+It is not necessary to perform a synchronization simply to retrieve new messages. All new messages are downloaded automatically when the main conversations screen is loaded and when a push notification is received. This limited update only looks at messages dated after the most recent message stored locally, so it uses less data.
 
-*   when you first install the application, in order to download all messages from VoIP.ms, and
-*   when you want to keep the local copy of SMS messages and the server copy in sync.
-
-In general, it is not necessary to perform a synchronization to retrieve new messages; all new messages are downloaded automatically when the main conversations screen is loaded and when a push notification is received.
-
-This limited update only looks at messages dated after the most recent message stored locally (similar to the "Retrieve only recent messages" option), so it uses less data.
+In general, it is only necessary to synchronize when you want to keep the local copy of messages and the server copy of messages in sync.
 
 ### Synchronization interval
 
 You can configure the application to perform synchronizations automatically. Smaller intervals consume more battery life.
 
-Note that it is not necessary to schedule automatic synchronizations simply to retrieve new messages. All new messages are downloaded automatically when the main conversations screen is loaded and when a push notification is received.
+It is not necessary to schedule automatic synchronizations simply to retrieve new messages. All new messages are downloaded automatically when the main conversations screen is loaded and when a push notification is received.
 
 ### Message retrieval start date
 
 When the application synchronizes with the VoIP.ms servers, it only retrieves messages on or after the message retrieval start date.
 
-By default, this date is set to the date you installed the application. It is recommended that you set this to the date on which you created your VoIP.ms account, so that all of your SMS messages will be downloaded during synchronization.
+By default, this date is set to the date you installed the application. It is recommended that you set this to the date on which you created your VoIP.ms account and then perform a synchronization, so that all of yourmessages will be downloaded.
 
 ### Retrieve only recent messages
 
