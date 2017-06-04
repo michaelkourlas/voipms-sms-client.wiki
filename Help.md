@@ -64,7 +64,7 @@ You can configure the app to schedule automatic synchronizations. Smaller interv
 
 It is not necessary to schedule automatic synchronizations simply to retrieve new messages. All new messages are downloaded automatically when the main conversations screen is loaded and when a push notification is received.
 
-In general, it is only necessary to schedule automatic synchronizations when you cannot use push notification, such as when you are using the F-Droid version of the app.
+In general, it is only necessary to schedule automatic synchronizations when you cannot use push notifications, such as when you are using the F-Droid version of the app.
 
 ### Synchronization start date
 
