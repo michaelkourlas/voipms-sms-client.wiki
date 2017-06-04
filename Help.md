@@ -56,7 +56,7 @@ You can initiate a synchronization with the VoIP.ms servers by swiping down on t
 
 It is not necessary to perform a synchronization simply to retrieve new messages. All new messages are downloaded automatically when the main conversations screen is loaded and when a push notification is received. This limited synchronization only checks for messages dated after the most recent message stored locally, so it uses less data.
 
-In general, it is only necessary to synchronize when you want to download messages from VoIP.ms dated before the most recent message stored locally, such as when you are first setting up the application.
+In general, it is only necessary to synchronize when you want to download messages from VoIP.ms dated before the most recent message stored locally, such as when you are first setting up the app.
 
 ### Synchronization interval
 
@@ -93,7 +93,7 @@ However, if setup fails for whatever reason, you can configure them manually by:
 * enabling the *SMS URL Callback* option; and
 * entering the following URL into the neighbouring field: [https://us-central1-voip-ms-sms-9ee2b.cloudfunctions.net/notify?did={TO}](https://us-central1-voip-ms-sms-9ee2b.cloudfunctions.net/notify?did={TO})
 
-If push notifications are configured correctly, VoIP.ms will send a callback to Google when your DID receives a text message. Google will then forward the callback to your device using Firebase Cloud Messaging.
+If push notifications are configured correctly, VoIP.ms will send a callback to Google when your DID receives a text message. Google will then forward the callback to your device using Firebase Cloud Messaging. When the app receives the callback, it performs a synchronization with the VoIP.ms servers and retrieves the text message. 
 
 To protect your privacy, the callback is configured to **only** include your DID. It does not include the text of individual messages.
 
